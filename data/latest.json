@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:37:05Z",
+  "updated_at": "2026-12-31T06:05:39Z",
   "source": "MUBI webpage",
   "items": [
     {
@@ -75,20 +75,6 @@
     {
       "rank": 6,
       "source_rank": 7,
-      "title": "Junktopia",
-      "raw_title": "Junk",
-      "mubi_year": 2026,
-      "slug": "junk-2026",
-      "mubi_id": 397700,
-      "url": "https://mubi.com/films/junk-2026",
-      "tmdb_id": 1661596,
-      "year": "2026",
-      "match_method": "clean-title-year",
-      "output_rank": 6
-    },
-    {
-      "rank": 7,
-      "source_rank": 8,
       "title": "Her Private Hell",
       "raw_title": "Her Private Hell",
       "mubi_year": 2026,
@@ -98,11 +84,11 @@
       "tmdb_id": 1469342,
       "year": "2026",
       "match_method": "title-year",
-      "output_rank": 7
+      "output_rank": 6
     },
     {
-      "rank": 8,
-      "source_rank": 9,
+      "rank": 7,
+      "source_rank": 8,
       "title": "Die My Love",
       "raw_title": "Die My Love",
       "mubi_year": 2025,
@@ -112,6 +98,20 @@
       "tmdb_id": 1033148,
       "year": "2025",
       "match_method": "title-year",
+      "output_rank": 7
+    },
+    {
+      "rank": 8,
+      "source_rank": 9,
+      "title": "Junktopia",
+      "raw_title": "Junk",
+      "mubi_year": 2026,
+      "slug": "junk-2026",
+      "mubi_id": 397700,
+      "url": "https://mubi.com/films/junk-2026",
+      "tmdb_id": 1661596,
+      "year": "2026",
+      "match_method": "clean-title-year",
       "output_rank": 8
     },
     {
@@ -201,20 +201,6 @@
     {
       "rank": 15,
       "source_rank": 17,
-      "title": "The Falling",
-      "raw_title": "The Fall",
-      "mubi_year": 2006,
-      "slug": "the-fall",
-      "mubi_id": 8696,
-      "url": "https://mubi.com/films/the-fall",
-      "tmdb_id": 983904,
-      "year": "2006",
-      "match_method": "title-year",
-      "output_rank": 15
-    },
-    {
-      "rank": 16,
-      "source_rank": 18,
       "title": "The Witch",
       "raw_title": "The Witch",
       "mubi_year": 2015,
@@ -223,6 +209,20 @@
       "url": "https://mubi.com/films/the-witch-2015",
       "tmdb_id": 526667,
       "year": "2015",
+      "match_method": "title-year",
+      "output_rank": 15
+    },
+    {
+      "rank": 16,
+      "source_rank": 18,
+      "title": "The Falling",
+      "raw_title": "The Fall",
+      "mubi_year": 2006,
+      "slug": "the-fall",
+      "mubi_id": 8696,
+      "url": "https://mubi.com/films/the-fall",
+      "tmdb_id": 983904,
+      "year": "2006",
       "match_method": "title-year",
       "output_rank": 16
     },
@@ -327,20 +327,6 @@
     {
       "rank": 24,
       "source_rank": 27,
-      "title": "Oldboy",
-      "raw_title": "Oldboy",
-      "mubi_year": 2003,
-      "slug": "oldboy",
-      "mubi_id": 114,
-      "url": "https://mubi.com/films/oldboy",
-      "tmdb_id": 670,
-      "year": "2003",
-      "match_method": "title-year",
-      "output_rank": 24
-    },
-    {
-      "rank": 25,
-      "source_rank": 28,
       "title": "The Mastermind",
       "raw_title": "The Mastermind",
       "mubi_year": 2025,
@@ -349,6 +335,20 @@
       "url": "https://mubi.com/films/the-mastermind",
       "tmdb_id": 1352624,
       "year": "2025",
+      "match_method": "title-year",
+      "output_rank": 24
+    },
+    {
+      "rank": 25,
+      "source_rank": 28,
+      "title": "Oldboy",
+      "raw_title": "Oldboy",
+      "mubi_year": 2003,
+      "slug": "oldboy",
+      "mubi_id": 114,
+      "url": "https://mubi.com/films/oldboy",
+      "tmdb_id": 670,
+      "year": "2003",
       "match_method": "title-year",
       "output_rank": 25
     },
@@ -369,20 +369,6 @@
     {
       "rank": 27,
       "source_rank": 30,
-      "title": "Late Fame",
-      "raw_title": "Late Fame",
-      "mubi_year": 2025,
-      "slug": "late-fame",
-      "mubi_id": 412117,
-      "url": "https://mubi.com/films/late-fame",
-      "tmdb_id": 1285895,
-      "year": "2026",
-      "match_method": "clean-title-year",
-      "output_rank": 27
-    },
-    {
-      "rank": 28,
-      "source_rank": 31,
       "title": "Faust",
       "raw_title": "Faust",
       "mubi_year": 1926,
@@ -392,6 +378,20 @@
       "tmdb_id": 10728,
       "year": "1926",
       "match_method": "title-year",
+      "output_rank": 27
+    },
+    {
+      "rank": 28,
+      "source_rank": 31,
+      "title": "Late Fame",
+      "raw_title": "Late Fame",
+      "mubi_year": 2025,
+      "slug": "late-fame",
+      "mubi_id": 412117,
+      "url": "https://mubi.com/films/late-fame",
+      "tmdb_id": 1285895,
+      "year": "2026",
+      "match_method": "clean-title-year",
       "output_rank": 28
     },
     {
@@ -425,20 +425,6 @@
     {
       "rank": 31,
       "source_rank": 34,
-      "title": "The Secret Agent",
-      "raw_title": "The Secret Agent",
-      "mubi_year": 2025,
-      "slug": "the-secret-agent-2025",
-      "mubi_id": 411498,
-      "url": "https://mubi.com/films/the-secret-agent-2025",
-      "tmdb_id": 1220564,
-      "year": "2025",
-      "match_method": "title-year",
-      "output_rank": 31
-    },
-    {
-      "rank": 32,
-      "source_rank": 35,
       "title": "Lady Bird",
       "raw_title": "Lady Bird",
       "mubi_year": 2017,
@@ -447,6 +433,20 @@
       "url": "https://mubi.com/films/lady-bird",
       "tmdb_id": 391713,
       "year": "2017",
+      "match_method": "title-year",
+      "output_rank": 31
+    },
+    {
+      "rank": 32,
+      "source_rank": 35,
+      "title": "The Secret Agent",
+      "raw_title": "The Secret Agent",
+      "mubi_year": 2025,
+      "slug": "the-secret-agent-2025",
+      "mubi_id": 411498,
+      "url": "https://mubi.com/films/the-secret-agent-2025",
+      "tmdb_id": 1220564,
+      "year": "2025",
       "match_method": "title-year",
       "output_rank": 32
     },
@@ -523,20 +523,6 @@
     {
       "rank": 40,
       "source_rank": 44,
-      "title": "Suzhou River",
-      "raw_title": "Suzhou River",
-      "mubi_year": 2000,
-      "slug": "suzhou-river",
-      "mubi_id": 22596,
-      "url": "https://mubi.com/films/suzhou-river",
-      "tmdb_id": 11599,
-      "year": "2000",
-      "match_method": "title-year",
-      "output_rank": 38
-    },
-    {
-      "rank": 41,
-      "source_rank": 45,
       "title": "The Non-Actor",
       "raw_title": "The Non-Actor",
       "mubi_year": 2025,
@@ -545,6 +531,20 @@
       "url": "https://mubi.com/films/the-non-actor",
       "tmdb_id": 1396608,
       "year": "2025",
+      "match_method": "title-year",
+      "output_rank": 38
+    },
+    {
+      "rank": 41,
+      "source_rank": 45,
+      "title": "Suzhou River",
+      "raw_title": "Suzhou River",
+      "mubi_year": 2000,
+      "slug": "suzhou-river",
+      "mubi_id": 22596,
+      "url": "https://mubi.com/films/suzhou-river",
+      "tmdb_id": 11599,
+      "year": "2000",
       "match_method": "title-year",
       "output_rank": 39
     },
@@ -635,20 +635,6 @@
     {
       "rank": 48,
       "source_rank": 52,
-      "title": "Whores' Glory",
-      "raw_title": "Whores' Glory",
-      "mubi_year": 2011,
-      "slug": "whores-glory",
-      "mubi_id": 87313,
-      "url": "https://mubi.com/films/whores-glory",
-      "tmdb_id": 85533,
-      "year": "2011",
-      "match_method": "title-year",
-      "output_rank": 46
-    },
-    {
-      "rank": 49,
-      "source_rank": 53,
       "title": "The Girl with the Needle",
       "raw_title": "The Girl with the Needle",
       "mubi_year": 2024,
@@ -658,11 +644,11 @@
       "tmdb_id": 1232827,
       "year": "2024",
       "match_method": "title-year",
-      "output_rank": 47
+      "output_rank": 46
     },
     {
-      "rank": 50,
-      "source_rank": 54,
+      "rank": 49,
+      "source_rank": 53,
       "title": "The Worst Person in the World",
       "raw_title": "The Worst Person in the World",
       "mubi_year": 2021,
@@ -671,6 +657,20 @@
       "url": "https://mubi.com/films/the-worst-person-in-the-world",
       "tmdb_id": 660120,
       "year": "2021",
+      "match_method": "title-year",
+      "output_rank": 47
+    },
+    {
+      "rank": 50,
+      "source_rank": 54,
+      "title": "Whores' Glory",
+      "raw_title": "Whores' Glory",
+      "mubi_year": 2011,
+      "slug": "whores-glory",
+      "mubi_id": 87313,
+      "url": "https://mubi.com/films/whores-glory",
+      "tmdb_id": 85533,
+      "year": "2011",
       "match_method": "title-year",
       "output_rank": 48
     },
@@ -789,34 +789,6 @@
     {
       "rank": 59,
       "source_rank": 65,
-      "title": "Decision to Leave",
-      "raw_title": "Decision to Leave",
-      "mubi_year": 2022,
-      "slug": "decision-to-leave",
-      "mubi_id": 281688,
-      "url": "https://mubi.com/films/decision-to-leave",
-      "tmdb_id": 705996,
-      "year": "2022",
-      "match_method": "title-year",
-      "output_rank": 57
-    },
-    {
-      "rank": 60,
-      "source_rank": 66,
-      "title": "Bad Tales",
-      "raw_title": "Bad Tales",
-      "mubi_year": 2020,
-      "slug": "bad-tales",
-      "mubi_id": 256256,
-      "url": "https://mubi.com/films/bad-tales",
-      "tmdb_id": 614292,
-      "year": "2020",
-      "match_method": "title-year",
-      "output_rank": 58
-    },
-    {
-      "rank": 61,
-      "source_rank": 67,
       "title": "Priscilla",
       "raw_title": "Priscilla",
       "mubi_year": 2023,
@@ -826,11 +798,53 @@
       "tmdb_id": 1020006,
       "year": "2023",
       "match_method": "title-year",
+      "output_rank": 57
+    },
+    {
+      "rank": 60,
+      "source_rank": 66,
+      "title": "Decision to Leave",
+      "raw_title": "Decision to Leave",
+      "mubi_year": 2022,
+      "slug": "decision-to-leave",
+      "mubi_id": 281688,
+      "url": "https://mubi.com/films/decision-to-leave",
+      "tmdb_id": 705996,
+      "year": "2022",
+      "match_method": "title-year",
+      "output_rank": 58
+    },
+    {
+      "rank": 61,
+      "source_rank": 67,
+      "title": "Ida",
+      "raw_title": "Ida",
+      "mubi_year": 2013,
+      "slug": "ida",
+      "mubi_id": 109808,
+      "url": "https://mubi.com/films/ida",
+      "tmdb_id": 209274,
+      "year": "2013",
+      "match_method": "title-year",
       "output_rank": 59
     },
     {
       "rank": 62,
       "source_rank": 68,
+      "title": "Bad Tales",
+      "raw_title": "Bad Tales",
+      "mubi_year": 2020,
+      "slug": "bad-tales",
+      "mubi_id": 256256,
+      "url": "https://mubi.com/films/bad-tales",
+      "tmdb_id": 614292,
+      "year": "2020",
+      "match_method": "title-year",
+      "output_rank": 60
+    },
+    {
+      "rank": 63,
+      "source_rank": 69,
       "title": "Dogtooth",
       "raw_title": "Dogtooth",
       "mubi_year": 2009,
@@ -840,11 +854,11 @@
       "tmdb_id": 38810,
       "year": "2009",
       "match_method": "title-year",
-      "output_rank": 60
+      "output_rank": 61
     },
     {
-      "rank": 63,
-      "source_rank": 69,
+      "rank": 64,
+      "source_rank": 70,
       "title": "Rotting in the Sun",
       "raw_title": "Rotting in the Sun",
       "mubi_year": 2023,
@@ -854,11 +868,11 @@
       "tmdb_id": 1058696,
       "year": "2023",
       "match_method": "title-year",
-      "output_rank": 61
+      "output_rank": 62
     },
     {
-      "rank": 64,
-      "source_rank": 70,
+      "rank": 65,
+      "source_rank": 71,
       "title": "Grand Theft Hamlet",
       "raw_title": "Grand Theft Hamlet",
       "mubi_year": 2024,
@@ -868,11 +882,11 @@
       "tmdb_id": 1234397,
       "year": "2024",
       "match_method": "title-year",
-      "output_rank": 62
+      "output_rank": 63
     },
     {
-      "rank": 65,
-      "source_rank": 71,
+      "rank": 66,
+      "source_rank": 72,
       "title": "Silvia Prieto",
       "raw_title": "Silvia Prieto",
       "mubi_year": 1999,
@@ -882,11 +896,11 @@
       "tmdb_id": 49984,
       "year": "1999",
       "match_method": "title-year",
-      "output_rank": 63
+      "output_rank": 64
     },
     {
-      "rank": 66,
-      "source_rank": 72,
+      "rank": 67,
+      "source_rank": 73,
       "title": "How to Have Sex",
       "raw_title": "How to Have Sex",
       "mubi_year": 2023,
@@ -896,11 +910,11 @@
       "tmdb_id": 1075175,
       "year": "2023",
       "match_method": "title-year",
-      "output_rank": 64
+      "output_rank": 65
     },
     {
-      "rank": 67,
-      "source_rank": 73,
+      "rank": 68,
+      "source_rank": 74,
       "title": "Good Time",
       "raw_title": "Good Time",
       "mubi_year": 2017,
@@ -909,20 +923,6 @@
       "url": "https://mubi.com/films/good-time",
       "tmdb_id": 429200,
       "year": "2017",
-      "match_method": "title-year",
-      "output_rank": 65
-    },
-    {
-      "rank": 68,
-      "source_rank": 74,
-      "title": "Ida",
-      "raw_title": "Ida",
-      "mubi_year": 2013,
-      "slug": "ida",
-      "mubi_id": 109808,
-      "url": "https://mubi.com/films/ida",
-      "tmdb_id": 209274,
-      "year": "2013",
       "match_method": "title-year",
       "output_rank": 66
     },
@@ -943,34 +943,6 @@
     {
       "rank": 70,
       "source_rank": 76,
-      "title": "Fallen Leaves",
-      "raw_title": "Fallen Leaves",
-      "mubi_year": 2023,
-      "slug": "fallen-leaves-2023",
-      "mubi_id": 346537,
-      "url": "https://mubi.com/films/fallen-leaves-2023",
-      "tmdb_id": 986280,
-      "year": "2023",
-      "match_method": "title-year",
-      "output_rank": 68
-    },
-    {
-      "rank": 71,
-      "source_rank": 77,
-      "title": "Challengers",
-      "raw_title": "Challengers",
-      "mubi_year": 2024,
-      "slug": "challengers",
-      "mubi_id": 391577,
-      "url": "https://mubi.com/films/challengers",
-      "tmdb_id": 937287,
-      "year": "2024",
-      "match_method": "title-year",
-      "output_rank": 69
-    },
-    {
-      "rank": 72,
-      "source_rank": 78,
       "title": "Morning Circle",
       "raw_title": "Morning Circle",
       "mubi_year": 2025,
@@ -980,11 +952,11 @@
       "tmdb_id": 1526689,
       "year": "2025",
       "match_method": "title-year",
-      "output_rank": 70
+      "output_rank": 68
     },
     {
-      "rank": 73,
-      "source_rank": 79,
+      "rank": 71,
+      "source_rank": 77,
       "title": "Queer",
       "raw_title": "Queer",
       "mubi_year": 2024,
@@ -994,11 +966,25 @@
       "tmdb_id": 1059128,
       "year": "2024",
       "match_method": "title-year",
-      "output_rank": 71
+      "output_rank": 69
     },
     {
-      "rank": 74,
-      "source_rank": 80,
+      "rank": 72,
+      "source_rank": 78,
+      "title": "Fallen Leaves",
+      "raw_title": "Fallen Leaves",
+      "mubi_year": 2023,
+      "slug": "fallen-leaves-2023",
+      "mubi_id": 346537,
+      "url": "https://mubi.com/films/fallen-leaves-2023",
+      "tmdb_id": 986280,
+      "year": "2023",
+      "match_method": "title-year",
+      "output_rank": 70
+    },
+    {
+      "rank": 73,
+      "source_rank": 79,
       "title": "Risa and the Wind Phone",
       "raw_title": "Risa and the Wind Phone",
       "mubi_year": 2025,
@@ -1008,6 +994,20 @@
       "tmdb_id": 1426451,
       "year": "2026",
       "match_method": "clean-title-year",
+      "output_rank": 71
+    },
+    {
+      "rank": 74,
+      "source_rank": 80,
+      "title": "Challengers",
+      "raw_title": "Challengers",
+      "mubi_year": 2024,
+      "slug": "challengers",
+      "mubi_id": 391577,
+      "url": "https://mubi.com/films/challengers",
+      "tmdb_id": 937287,
+      "year": "2024",
+      "match_method": "title-year",
       "output_rank": 72
     },
     {
@@ -1083,6 +1083,20 @@
     {
       "rank": 80,
       "source_rank": 86,
+      "title": "Pepi, Luci, Bom",
+      "raw_title": "Pepi, Luci, Bom",
+      "mubi_year": 1980,
+      "slug": "pepi-luci-bom",
+      "mubi_id": 5138,
+      "url": "https://mubi.com/films/pepi-luci-bom",
+      "tmdb_id": 4499,
+      "year": "1980",
+      "match_method": "title-year",
+      "output_rank": 78
+    },
+    {
+      "rank": 81,
+      "source_rank": 87,
       "title": "Magic Farm",
       "raw_title": "Magic Farm",
       "mubi_year": 2025,
@@ -1092,11 +1106,11 @@
       "tmdb_id": 1309962,
       "year": "2025",
       "match_method": "title-year",
-      "output_rank": 78
+      "output_rank": 79
     },
     {
-      "rank": 81,
-      "source_rank": 87,
+      "rank": 82,
+      "source_rank": 88,
       "title": "La Ciénaga",
       "raw_title": "La ciénaga",
       "mubi_year": 2001,
@@ -1105,20 +1119,6 @@
       "url": "https://mubi.com/films/la-cienaga",
       "tmdb_id": 58429,
       "year": "2001",
-      "match_method": "title-year",
-      "output_rank": 79
-    },
-    {
-      "rank": 82,
-      "source_rank": 88,
-      "title": "Pepi, Luci, Bom",
-      "raw_title": "Pepi, Luci, Bom",
-      "mubi_year": 1980,
-      "slug": "pepi-luci-bom",
-      "mubi_id": 5138,
-      "url": "https://mubi.com/films/pepi-luci-bom",
-      "tmdb_id": 4499,
-      "year": "1980",
       "match_method": "title-year",
       "output_rank": 80
     },
@@ -1221,8 +1221,8 @@
       "output_rank": 87
     },
     {
-      "rank": 91,
-      "source_rank": 98,
+      "rank": 90,
+      "source_rank": 96,
       "title": "The Love That Remains",
       "raw_title": "The Love That Remains",
       "mubi_year": 2025,
@@ -1237,20 +1237,6 @@
     {
       "rank": 92,
       "source_rank": 99,
-      "title": "Crash",
-      "raw_title": "Crash",
-      "mubi_year": 1996,
-      "slug": "crash",
-      "mubi_id": 982,
-      "url": "https://mubi.com/films/crash",
-      "tmdb_id": 884,
-      "year": "1996",
-      "match_method": "title-year",
-      "output_rank": 89
-    },
-    {
-      "rank": 93,
-      "source_rank": 100,
       "title": "The Edge of Heaven",
       "raw_title": "The Edge of Heaven",
       "mubi_year": 2007,
@@ -1260,6 +1246,20 @@
       "tmdb_id": 2014,
       "year": "2007",
       "match_method": "title-year",
+      "output_rank": 89
+    },
+    {
+      "rank": 93,
+      "source_rank": 100,
+      "title": "Sometimes I Think About Dying",
+      "raw_title": "Sometimes I Think About Dying",
+      "mubi_year": 2023,
+      "slug": "sometimes-i-think-about-dying-2023",
+      "mubi_id": 364298,
+      "url": "https://mubi.com/films/sometimes-i-think-about-dying-2023",
+      "tmdb_id": 891933,
+      "year": "2024",
+      "match_method": "clean-title-year",
       "output_rank": 90
     }
   ],
@@ -1285,8 +1285,8 @@
       "url": "https://mubi.com/films/devil-in-miss-jones"
     },
     {
-      "rank": 90,
-      "source_rank": 97,
+      "rank": 91,
+      "source_rank": 98,
       "title": "Two/One",
       "raw_title": "Two/One",
       "mubi_year": 2019,
